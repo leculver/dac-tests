@@ -266,7 +266,3 @@ GetGenerationTableSvr, GetFinalizationFillPointersSvr, GetObjectComWrappersData.
   This is expected behavior, not a bug.
 - `GetAssemblyList(SystemDomain)` returns `E_INVALIDARG` because SystemDomain does
   not hold assemblies in .NET Core. Also expected.
-
-## License
-
-MIT
